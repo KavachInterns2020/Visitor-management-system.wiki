@@ -1,7 +1,8 @@
 ## Key features:
 
 ***
-1.Ease of Use<br/>  
+1.Ease of Use  
+ 
 2.Notifications that Match Receivers’ Preferences
 3.Preregistration and Repeat Visitor Features
 4.Secured Data
