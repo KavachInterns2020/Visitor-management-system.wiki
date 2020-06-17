@@ -1,0 +1,20 @@
+## Key features:
+
+***
+1.Ease of Use
+2.Notifications that Match Receivers’ Preferences
+3.Preregistration and Repeat Visitor Features
+4.Secured Data
+5.Software Integrations
+6.Unlimited Usage Capacity
+
+###  Notify Hosts Instantly:
+A quality Visitor Management solution ensures hosts are notified of visitor arrivals, regardless of their destination. Whenever a visitor completes their check-in process via a Visitor Management solution, automated notifications are sent as; SMS, Email, Push Notifications etc. to inform hosts of visitors arrivals. Once notified, hosts can either send communication messages to the Visitor Management solution to notify awaiting visitors of delays or they can begin travelling towards reception for visitor collection.
+
+By creating direct communication channels between hosts and visitors, this feature can be used to reduce the time visitors spend waiting at reception and also improve overall visitor first impressions with a user-focused, self-service check-in process.
+
+### User Friendly:
+While basic Visitor Management solutions allow for quick check-in experiences, great Visitor Management solutions offer additional complex system functionalities without compromising the User Interface. Integrating brand logos and color
+schemes into the front-end of a Visitor Management solution can speak volumes when assessing the brand enhancing effects of a unique first impression for visitors. Additionally, as the first point-of-contact new arrivals on site, workflows should provide simple, fast and efficient User Experiences, this can be achieved by integrating multiple language options for different solution deployment locations, catering to visitors of different nationalities.
+
+ 
