@@ -1,0 +1,2 @@
+![](https://raw.githubusercontent.com/KavachNetworks/Visitor-management-system/master/UseCaseDiagram1.jpg)
+![](https://raw.githubusercontent.com/KavachNetworks/Visitor-management-system/master/FlowchartDiagram1.jpg)
