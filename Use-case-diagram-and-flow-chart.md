@@ -1,6 +1,7 @@
-Use case diagram:### 
+### Use case diagram:
 
 ![](https://raw.githubusercontent.com/KavachNetworks/Visitor-management-system/master/UseCaseDiagram1.jpg)
 
-Flow chart:### 
+### Flow chart:
+
 ![](https://raw.githubusercontent.com/KavachNetworks/Visitor-management-system/master/FlowchartDiagram1.jpg)
